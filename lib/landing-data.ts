@@ -9,6 +9,7 @@ export const navLinks = [
   { label: "How it works", href: "#process" },
   { label: "Mock tests", href: "#mock-tests" },
   { label: "Features", href: "#features" },
+  { label: "Guides", href: "/pte-tips" },
   { label: "FAQ", href: "#faq" },
 ];
 
@@ -196,9 +197,19 @@ export const faqs = [
       "Sites like PTEHUB focus on question banks and static mock bundles. Agentic PTE adds a live AI tutor that listens, scores, and coaches you in real time — with scenarios grounded in migration, work, and daily life.",
   },
   {
+    question: "Is Agentic PTE good for Nepali and Indian students?",
+    answer:
+      "Yes — it is built with Nepali and Indian students specifically in mind. The speaking agent understands common pronunciation patterns from South Asian English, flags the specific errors that cost marks (v/w confusion, article omission, sentence stress), and gives targeted feedback rather than generic scores.",
+  },
+  {
     question: "Can I practice all four PTE skills in one place?",
     answer:
       "Yes. Speaking, Writing, Reading, and Listening are integrated. Run skill-specific drills or full-length mock tests that follow the same sectional flow as the Pearson exam.",
+  },
+  {
+    question: "What PTE score do I need for Australian PR, and can Agentic PTE help me hit it?",
+    answer:
+      "For Australian skilled migration, PTE 65 earns standard English points and PTE 79+ earns superior English points — a difference of 10 migration points that can determine whether you receive an invitation. The PR Sprint path is specifically designed to help you hit 79+, with weekly mock cadence, weak-skill sprints, and agent check-ins.",
   },
   {
     question: "Are the mock tests scored like the real exam?",
@@ -206,9 +217,9 @@ export const faqs = [
       "Our simulations use Pearson-aligned rubrics and timing. AI scoring is calibrated for practice feedback; for official results you still sit the Pearson PTE Academic test.",
   },
   {
-    question: "Is this suitable for Australian PR (79+)?",
+    question: "How long does it take to prepare for PTE with Agentic PTE?",
     answer:
-      "Absolutely. PR Sprint paths prioritise the speaking and writing bands most applicants need for extra migration points, with weekly mock cadence and agent check-ins.",
+      "Most students see meaningful score improvements within 4–6 weeks of daily practice. Reaching 65+ from a moderate English base typically takes 4–8 weeks. Reaching 79+ typically takes 8–12 weeks. The AI tracks your progress and adjusts the plan so you are always working on what matters most.",
   },
   {
     question: "Do I need special equipment?",
@@ -224,10 +235,17 @@ export const faqs = [
 
 export const footerLinks = {
   product: [
-    { label: "Mock tests", href: "#mock-tests" },
+    { label: "Free mock test", href: "/pte-mock-test" },
     { label: "Speaking Agent", href: "#mock-tests" },
-    { label: "PR Sprint", href: "#mock-tests" },
+    { label: "PR Sprint (79+)", href: "#mock-tests" },
     { label: "Pricing", href: "#cta" },
+  ],
+  guides: [
+    { label: "PTE Preparation Nepal", href: "/pte-preparation-nepal" },
+    { label: "PTE vs IELTS Nepal", href: "/pte-vs-ielts-nepal" },
+    { label: "PTE Speaking Tips", href: "/pte-speaking-tips-nepali-accent" },
+    { label: "PTE Writing Templates", href: "/pte-writing-templates" },
+    { label: "All guides", href: "/pte-tips" },
   ],
   company: [
     { label: "About", href: "#" },

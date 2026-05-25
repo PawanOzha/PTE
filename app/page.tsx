@@ -4,6 +4,7 @@ import { CTASection } from "@/components/landing/CTASection";
 import { FAQSection } from "@/components/landing/FAQSection";
 import { FeaturesSection } from "@/components/landing/FeaturesSection";
 import { Footer } from "@/components/landing/Footer";
+import { GuidesSection } from "@/components/landing/GuidesSection";
 import { Hero } from "@/components/landing/Hero";
 import { MockModulesSection } from "@/components/landing/MockModulesSection";
 import { Navbar } from "@/components/landing/Navbar";
@@ -14,7 +15,6 @@ import { TrustMarquee } from "@/components/landing/TrustMarquee";
 import { FaqSchema, SoftwareAppSchema, EducationalServiceSchema } from "@/components/seo/JsonLd";
 import { faqs } from "@/lib/landing-data";
 
-// ─── Page-level metadata overrides layout defaults ──────────────────────────
 export const metadata: Metadata = {
   title: "Agentic PTE – Free AI PTE Practice, Mock Tests & Speaking Feedback",
   description:
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
-      {/* ─── Structured data for this page ─────────────────────────────────
-          FAQSchema  → Google may show your FAQ directly in search results
-          SoftwareAppSchema → Tells Google / AI engines this is a web app
+      {/* ─── Structured data ────────────────────────────────────────────────
+          FAQSchema            → Google FAQ rich snippets in search results
+          SoftwareAppSchema    → Shows as education app with pricing in results
           EducationalServiceSchema → Targets "PTE coaching Nepal / India" searches
       ──────────────────────────────────────────────────────────────────── */}
       <FaqSchema faqs={faqs} />
@@ -51,6 +51,7 @@ export default function Home() {
           <MockModulesSection />
           <StatsSection />
           <FeaturesSection />
+          <GuidesSection />
           <TestimonialsSection />
           <FAQSection />
           <CTASection />
